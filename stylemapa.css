@@ -1,0 +1,64 @@
+
+body {
+    margin: 0;
+    font-family: sans-serif, Arial;
+    background-color: #6a8f6b;
+}
+
+header {
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 30px;
+}
+
+.logo-titulo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-titulo img {
+  width: 120px;
+  height: 120px;
+}
+
+.logo-titulo h3 {
+  margin-left: 60px;
+}
+
+.menu1 a {
+  color: white;
+  text-decoration: none;
+  margin-left: 40px;
+  
+}
+
+.menu1 a:hover {
+  text-decoration: underline;
+}
+
+.mapa {
+  display: flex;
+  flex-direction: column; /*  pone el título arriba del mapa */
+  align-items: center;     /*  centra todo horizontalmente */
+  margin-top: 30px;
+}
+
+.mapa {
+  display: flex;
+  justify-content: center;
+}
+
+.mapa h2 {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.mapa iframe {
+  width: 80%;
+  max-width: 800px;
+  height: 450px;
+  border: 0;
+}

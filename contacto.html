@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+     <meta charset="UTF-8">
+     <title>Descubriendo.mza</title>
+     <link rel="stylesheet" href="stylecontacto.css">
+</head>
+
+<body>
+
+    <header>
+        
+        <div class="logo-titulo">
+            <img src=imagenes/logo/logo1.png alt="logo">
+            <h3>TURISMO EN MENDOZA</h3>
+        </div>
+
+        <nav class="menu1">
+            <a href="index.html">Inicio</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="mapa.html">Mapa</a>
+            <a href="sobreMendoza.html">Sobre Mendoza</a>
+        </nav>
+    </header>
+
+<!-- -->
+
+    <section class="registro">
+        <div class="contenedor-registro">
+            <h1>Contacto</h1>
+
+    <form action="guardarcontacto.php" method="post">
+        <input type="text" name="NombreCompleto" placeholder="Nombre Completo" required>
+        <input type="email" name="Mail" placeholder="Mail" required>
+        <input type="tel" name="Telefono" placeholder="Teléfono" required>
+        <input type="text" name="Pais" placeholder="País de residencia" required>
+        <input type="text" name="Consulta" placeholder="Consulta" required>
+        <button type="submit">Enviar</button>
+    </form>
+
+        </div>
+    </section>
+    <footer>
+        TURISMO EN MENDOZA
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+     <meta charset="UTF-8">
+     <title>Descubriendo.mza</title>
+     <link rel="stylesheet" href="styleinicio.css">
+</head>
+
+<body>
+
+    <header>
+        
+        <div class="logo-titulo">
+            <img src=imagenes/logo/logo1.png alt="logo">
+            <h3>TURISMO EN MENDOZA</h3>
+        </div>
+
+        <nav class="menu1">
+            <a href="index.html">Inicio</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="mapa.html">Mapa</a>
+            <a href="sobreMendoza.html">Sobre Mendoza</a>
+        </nav>
+    </header>
+ 
+
+    <div class="portada">
+          <img src="imagenes/portada/grande.jpg" alt="Cordillera en Mendoza">
+          <h1>DESCUBRIENDO MENDOZA</h1>
+          <p>Tu próxima experiencia te espera en esta provincia</p>
+    </div>
+
+    <p class="descripcion">
+        Te guiamos a descubrir lo mejor de la provincia: sus rutas del vino, su naturaleza imponente y su gastronomía de primer nivel. Planificá tu viaje con nosotros y disfrutá cada momento.
+    </p>
+
+
+   
+    <div class="menucirculos">
+        
+        <a href="naturaleza1.html">
+            <img src="imagenes/portada/naturaleza.jpg" alt="Naturaleza">
+            <p>Naturaleza y aventura</p>
+        </a>
+        <a href="actividades1.html">
+            <img src="imagenes/portada/actividad.jpg" alt="Actividades">
+            <p>Actividades</p>
+        </a>
+        <a href="gastronomia1.html">
+            <img src="imagenes/portada/comida.jpg" alt="Gastronomía">
+            <p>Gastronomía</p>
+        </a>
+        <a href="paseos1.html">
+            <img src="imagenes/portada/abajo1.jpeg" alt="Paseos">
+            <p>Paseos</p>
+        </a>
+        <a href="alojamiento1.html">
+            <img src="imagenes/portada/alojamiento.jpg" alt="Alojamiento">
+            <p>Alojamientos</p>
+        </a>
+        <a href="festivales1.html">
+            <img src="imagenes/portada/festivales.jpg" alt="Festivales">
+            <p>Festivales</p>
+        </a>
+            <a href="bodegas1.html">
+            <img src="imagenes/portada/bodegas.jpg" alt="Bodegas">
+            <p>Bodegas</p>
+        </a>
+        <a href="transporte.html">
+            <img src="imagenes/portada/transporte.jpg" alt="Transportes">
+            <p>Transportes</p>
+        </a>
+    </div>
+  
+
+    <div class="galeria">
+        <img src="imagenes/portada/abajo2.jpeg">
+        <img src="imagenes/portada/abajo5.jpg">
+        <img src="imagenes/portada/abajo3.jpeg">
+    </div>
+
+    <footer>
+       TURISMO EN MENDOZA — <span id="horaActual"></span> <!--span es una etiqueta-->
+    </footer>
+
+    <script>
+        function actualizarHora() {
+            const ahora = new Date();
+            const horas = String(ahora.getHours()).padStart(2, '0');
+            const minutos = String(ahora.getMinutes()).padStart(2, '0');
+            const segundos = String(ahora.getSeconds()).padStart(2, '0');
+            document.getElementById("horaActual").textContent = `${horas}:${minutos}:${segundos}`;
+        }
+        setInterval(actualizarHora, 1000);
+        actualizarHora();
+    </script>
+
+</body>
+</html>
+
+
+  
