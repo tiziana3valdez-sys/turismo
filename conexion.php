@@ -3,7 +3,7 @@ $servidor = "localhost";
 $usuario = "root";
 $contraseña = "";
 $base_datos = "turismo_contacto";
-$charset = 'utf8mb4'; //formato de base de datos
+$charset = 'utf8mb4'; 
 
 // Crear conexión
 $conexionturismo = new mysqli($servidor, $usuario, $contraseña, $base_datos);

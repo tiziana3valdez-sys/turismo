@@ -11,10 +11,10 @@ $sql = "INSERT INTO tconsulta (NombreCompleto, Mail, Telefono, Pais, Consulta)
         VALUES ('$nombre', '$mail', '$telefono', '$pais', '$consulta')";
 
 if ($conexionturismo->query($sql) === TRUE) {
-    echo "<script>alert('Consulta enviada correctamente.'); window.location.href='inicio.html';</script>"; //java window.alert() (location pq vuelve a la direccion dw referencia)
+    echo "<script>alert('Consulta enviada correctamente.'); window.location.href='index.html';</script>"; //java window.alert() (location pq vuelve a la direccion dw referencia)
 } else {
 
-    echo "Error: " . $sql . "<br>" . $conexionturismo->error;
+    echo "Error";
 }
 
 $conexionturismo->close();
